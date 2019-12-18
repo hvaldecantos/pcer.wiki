@@ -2,7 +2,7 @@ Please, follow these recommendations.
 
 ## conda:
 
-Install conda to manage the environment for development. Follow the `environment-linux-64.txt` or `environment-wind-64.txt` to create the right environment depending on your the OS.
+Install conda to manage the environment for development. Follow the `environment-linux-64.txt` or `environment-wind-64.txt` to create the right environment depending on your OS.
 
 ## git:
 
